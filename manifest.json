@@ -1,0 +1,23 @@
+{
+  "id": "./",
+  "name": "阿昌旅行社-杭州",
+  "short_name": "阿昌在杭州",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f6efe2",
+  "theme_color": "#3b4d3b",
+  "icons": [
+    {
+      "src": "./imgAppIcon-192.jpg",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "./imgAppIcon-512.jpg",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
